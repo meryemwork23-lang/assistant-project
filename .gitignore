@@ -1,0 +1,10 @@
+# Claude Code session files
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
